@@ -16,15 +16,38 @@ I'm a developer interested in building practical solutions at the intersection o
 - **Approach:** Build, experiment, evaluate and iterate.
 - **Open to:** Entry-level software, AI/ML and data-focused roles.
 
+## Experience
+
+**Software Engineer Intern — Full Stack Developer** · Witzeal Technologies Pvt. Ltd., Gurugram
+
+Worked across backend development, SQL query optimization, frontend integration, testing, debugging and deployment workflows.
+
+## Highlights
+
+- 🥇 **1st Prize** — Techinfra 2.0 (2025)
+- 🥈 **1st Runner-up** — 6th Technovation Hackathon (January 2025)
+
+## Education
+
+**B.Tech — Computer Science Engineering** · Sharda University, Greater Noida  
+Specialization: Artificial Intelligence for IoT · 2023–Present
+
 ## Featured projects
 
 | Project | What it does | Explore |
 | :--- | :--- | :---: |
-| **MRI Insight** | Brain MRI analysis and visualization | [Repository](https://github.com/garvmakhija/MRI-Insight) |
+| **MRI Insight** | Brain MRI segmentation, classification and 3D visualization | [Repository](https://github.com/garvmakhija/MRI-Insight) · [Live app](https://mri-insight.onrender.com/) |
 | **Gesture Bridge** | Real-time hand gesture recognition and webhook automation | [Repository](https://github.com/garvmakhija/Gesture-Bridge) |
 | **2D Drawing Tool** | Interactive canvas with drawing, editing and measurement tools | [Repository](https://github.com/garvmakhija/2d-drawing-tool) |
-| **Waterborne Disease Prediction** | Predictive analytics for waterborne disease | [Repository](https://github.com/garvmakhija/WaterBorne_Disease_Prediction) |
+| **Waterborne Disease Prediction** | ML-based prediction and risk assessment dashboard | [Repository](https://github.com/garvmakhija/WaterBorne_Disease_Prediction) · [Live app](https://waterborne-disease-ai.vercel.app/) |
 | **Portfolio Website** | Personal developer portfolio | [Repository](https://github.com/garvmakhija/Portfolio-Website) |
+
+## Certifications
+
+- Cloud Computing and Database Management Using SQL and Python — UI Educon
+- Data Structures and Algorithms (Java) — Apna College
+- Ethics in Engineering Practice — NPTEL, IIT Madras
+- Java Foundations — Oracle Academy
 
 ## Tech stack
 
