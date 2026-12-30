@@ -10,17 +10,21 @@
 
 ## About me
 
-I'm a developer interested in building practical solutions at the intersection of artificial intelligence, data science and software engineering. My projects span medical imaging, real-time computer vision, predictive analytics and interactive web applications.
+I'm a final-year B.Tech Computer Science & Engineering (IoT) student at Sharda University, graduating in 2027. I build practical software at the intersection of full-stack development, AI/ML, computer vision and embedded systems. My experience includes Node.js/SQL backend development at Witzeal and C/STM32 firmware development at Plaksha.
 
-- **Focus:** Machine learning, computer vision and full-stack development.
+- **Focus:** Software engineering, backend development, computer vision and embedded/IoT systems.
 - **Approach:** Build, experiment, evaluate and iterate.
-- **Open to:** Entry-level software, AI/ML and data-focused roles.
+- **Open to:** Paid engineering internships and entry-level roles in Delhi, Noida and Gurugram.
 
 ## Experience
 
 **Software Engineer Intern — Full Stack Developer** · Witzeal Technologies Pvt. Ltd., Gurugram
 
-Worked across backend development, SQL query optimization, frontend integration, testing, debugging and deployment workflows.
+Worked across Node.js backend development, SQL query optimization, frontend integration, testing, debugging and deployment workflows (May–July 2025).
+
+**Trainee, ER&S Department — Embedded Firmware** · Plaksha Devices & Applications, New Delhi (July–October 2026)
+
+Developed and debugged STM32 firmware in C with Zephyr RTOS, including ADC/PWM, DWIN HMI communication, sensor interfacing and system testing.
 
 ## Highlights
 
@@ -30,7 +34,7 @@ Worked across backend development, SQL query optimization, frontend integration,
 ## Education
 
 **B.Tech — Computer Science Engineering** · Sharda University, Greater Noida  
-Specialization: Artificial Intelligence for IoT · 2023–Present
+Specialization: Artificial Intelligence for IoT · 2023–2027 (expected)
 
 ## Featured projects
 
@@ -41,6 +45,10 @@ Specialization: Artificial Intelligence for IoT · 2023–Present
 | **2D Drawing Tool** | Interactive canvas with drawing, editing and measurement tools | [Repository](https://github.com/garvmakhija/2d-drawing-tool) |
 | **Waterborne Disease Prediction** | ML-based prediction and risk assessment dashboard | [Repository](https://github.com/garvmakhija/WaterBorne_Disease_Prediction) · [Live app](https://waterborne-disease-ai.vercel.app/) |
 | **Portfolio Website** | Personal developer portfolio | [Repository](https://github.com/garvmakhija/Portfolio-Website) |
+
+## Research publication
+
+**Co-author — AI Powered Traffic Management System**, *International Journal of Intelligent Transportation Systems Research*, 24, 1587–1598 (2026). Contributed to YOLOv8 model training, testing and computer vision integration. [Read the publication](https://doi.org/10.1007/s13177-025-00541-5).
 
 ## Certifications
 
@@ -56,6 +64,8 @@ Specialization: Artificial Intelligence for IoT · 2023–Present
 **Languages & Web**
 
 <img src="https://skillicons.dev/icons?i=python,js,html,css,react,nodejs&theme=dark" alt="Python, JavaScript, HTML, CSS, React, Node.js"/>
+
+**Embedded systems:** C, STM32, Zephyr RTOS, ADC/PWM, NVIDIA Jetson Nano
 
 **AI, Backend & Tools**
 
